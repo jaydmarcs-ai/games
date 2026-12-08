@@ -1,0 +1,12 @@
+{
+  "name": "guess-the-quiz",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test/sim.mjs && node test/claim8.mjs && node test/number.mjs && node test/text.mjs && node test/images.mjs && node test/editor.mjs && node test/old-state.mjs",
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": ">=8.2.0"
+  }
+}

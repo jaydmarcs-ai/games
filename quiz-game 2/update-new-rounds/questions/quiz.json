@@ -1,0 +1,1743 @@
+{
+ "rounds": [
+  {
+   "id": "general",
+   "title": "General knowledge",
+   "kind": "standard",
+   "seconds": 20,
+   "blurb": "Thirty mixed questions. Every team answers every question.",
+   "questions": [
+    {
+     "text": "Which planet is known as the Red Planet?",
+     "options": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Mercury"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "How many continents are there on Earth?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Which is the largest ocean on Earth?",
+     "options": [
+      "Pacific",
+      "Atlantic",
+      "Indian",
+      "Arctic"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "What is the chemical symbol for gold?",
+     "options": [
+      "Ag",
+      "Au",
+      "Gd",
+      "Go"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Who painted the Mona Lisa?",
+     "options": [
+      "Michelangelo",
+      "Raphael",
+      "Botticelli",
+      "Leonardo da Vinci"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Which is the longest river in Africa?",
+     "options": [
+      "Congo",
+      "Niger",
+      "Nile",
+      "Zambezi"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "In which country is Mount Kilimanjaro?",
+     "options": [
+      "Kenya",
+      "Tanzania",
+      "Uganda",
+      "Ethiopia"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "What is the hardest natural substance?",
+     "options": [
+      "Quartz",
+      "Topaz",
+      "Steel",
+      "Diamond"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Which language has the most native speakers?",
+     "options": [
+      "English",
+      "Spanish",
+      "Mandarin Chinese",
+      "Hindi"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "What is the smallest prime number?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Which gas do plants take in for photosynthesis?",
+     "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Which is the largest lake in Africa?",
+     "options": [
+      "Lake Tanganyika",
+      "Lake Victoria",
+      "Lake Malawi",
+      "Lake Turkana"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "How many days are there in a leap year?",
+     "options": [
+      "365",
+      "366",
+      "364",
+      "367"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "What is the capital city of Australia?",
+     "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Which is the highest mountain in Kenya?",
+     "options": [
+      "Mount Elgon",
+      "Mount Kenya",
+      "Mount Longonot",
+      "Mount Suswa"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "How many bones does an adult human body have?",
+     "options": [
+      "196",
+      "206",
+      "216",
+      "226"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Which country gave the Statue of Liberty to the United States?",
+     "options": [
+      "Britain",
+      "France",
+      "Spain",
+      "Italy"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "What is the largest animal on Earth?",
+     "options": [
+      "African elephant",
+      "Blue whale",
+      "Giraffe",
+      "Hippopotamus"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "What is the currency of Japan?",
+     "options": [
+      "Won",
+      "Yuan",
+      "Yen",
+      "Ringgit"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Which is the smallest country in the world by area?",
+     "options": [
+      "Monaco",
+      "Vatican City",
+      "San Marino",
+      "Liechtenstein"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "At what temperature does water boil at sea level, in degrees Celsius?",
+     "options": [
+      "90",
+      "100",
+      "110",
+      "120"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Who wrote the play Romeo and Juliet?",
+     "options": [
+      "Charles Dickens",
+      "William Shakespeare",
+      "Jane Austen",
+      "Mark Twain"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Which blood group is the universal red cell donor?",
+     "options": [
+      "A positive",
+      "AB negative",
+      "O negative",
+      "B positive"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Which is the largest hot desert in the world?",
+     "options": [
+      "Gobi",
+      "Kalahari",
+      "Sahara",
+      "Arabian"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "How many sides does a hexagon have?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Which is the fastest land animal?",
+     "options": [
+      "Lion",
+      "Leopard",
+      "Cheetah",
+      "Greyhound"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Which planet is famous for its prominent rings?",
+     "options": [
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "What is the capital city of Egypt?",
+     "options": [
+      "Alexandria",
+      "Cairo",
+      "Luxor",
+      "Giza"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Which vitamin does the body make when skin is exposed to sunlight?",
+     "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "How many keys does a standard piano have?",
+     "options": [
+      "66",
+      "76",
+      "88",
+      "98"
+     ],
+     "correct": 2
+    }
+   ]
+  },
+  {
+   "id": "pick",
+   "title": "Claim your category",
+   "kind": "claim",
+   "seconds": 20,
+   "pickSeconds": 15,
+   "breakAfterMinutes": 30,
+   "blurb": "A team is drawn at random, chooses a category and plays it alone. Then the next team is drawn. A category can only be chosen once, and no other team can answer a category that has been chosen.",
+   "categories": [
+    {
+     "id": "sports",
+     "name": "Sports",
+     "questions": [
+      {
+       "text": "Which country won the 2022 FIFA World Cup?",
+       "options": [
+        "Brazil",
+        "France",
+        "Croatia",
+        "Argentina"
+       ],
+       "correct": 3
+      },
+      {
+       "text": "Which Kenyan ran the first marathon in under two hours, in a special 2019 event in Vienna?",
+       "options": [
+        "Eliud Kipchoge",
+        "David Rudisha",
+        "Geoffrey Kamworor",
+        "Kipchoge Keino"
+       ],
+       "correct": 0
+      },
+      {
+       "text": "Which country hosted the 2016 Summer Olympics?",
+       "options": [
+        "China",
+        "United Kingdom",
+        "Brazil",
+        "Greece"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "David Rudisha holds the world record in which event?",
+       "options": [
+        "400 metres",
+        "1500 metres",
+        "Marathon",
+        "800 metres"
+       ],
+       "correct": 3
+      },
+      {
+       "text": "How many rings are on the Olympic flag?",
+       "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "correct": 1
+      },
+      {
+       "text": "Which country has won the most men's FIFA World Cups?",
+       "options": [
+        "Brazil",
+        "Germany",
+        "Italy",
+        "Argentina"
+       ],
+       "correct": 0
+      },
+      {
+       "text": "In which sport do you score a birdie?",
+       "options": [
+        "Tennis",
+        "Cricket",
+        "Golf",
+        "Rugby"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Which Kenyan won the women's 1500 metres Olympic gold medal at Paris 2024?",
+       "options": [
+        "Beatrice Chebet",
+        "Mary Keitany",
+        "Vivian Cheruiyot",
+        "Faith Kipyegon"
+       ],
+       "correct": 3
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "name": "History",
+     "questions": [
+      {
+       "text": "In which year did Kenya gain independence?",
+       "options": [
+        "1957",
+        "1960",
+        "1963",
+        "1964"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Who was Kenya's first president?",
+       "options": [
+        "Daniel arap Moi",
+        "Jomo Kenyatta",
+        "Mwai Kibaki",
+        "Tom Mboya"
+       ],
+       "correct": 1
+      },
+      {
+       "text": "Which ancient civilisation built the Colosseum?",
+       "options": [
+        "Greek",
+        "Ottoman",
+        "Persian",
+        "Roman"
+       ],
+       "correct": 3
+      },
+      {
+       "text": "In which year did the Second World War end?",
+       "options": [
+        "1943",
+        "1945",
+        "1948",
+        "1950"
+       ],
+       "correct": 1
+      },
+      {
+       "text": "Who was the first President of the United States?",
+       "options": [
+        "Thomas Jefferson",
+        "Abraham Lincoln",
+        "John Adams",
+        "George Washington"
+       ],
+       "correct": 3
+      },
+      {
+       "text": "In which country are the Great Pyramids of Giza?",
+       "options": [
+        "Egypt",
+        "Sudan",
+        "Libya",
+        "Iraq"
+       ],
+       "correct": 0
+      },
+      {
+       "text": "Which South African leader was released from prison in 1990?",
+       "options": [
+        "Desmond Tutu",
+        "Thabo Mbeki",
+        "Nelson Mandela",
+        "Steve Biko"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "In which year did the Berlin Wall fall?",
+       "options": [
+        "1961",
+        "1975",
+        "1989",
+        "1991"
+       ],
+       "correct": 2
+      }
+     ]
+    },
+    {
+     "id": "jw",
+     "name": "JW",
+     "questions": [
+      {
+       "text": "What is the name of the building where Jehovah's Witnesses meet for worship?",
+       "options": [
+        "Synagogue",
+        "Kingdom Hall",
+        "Cathedral",
+        "Tabernacle"
+       ],
+       "correct": 1
+      },
+      {
+       "text": "Which Bible translation is published by Jehovah's Witnesses?",
+       "options": [
+        "Good News Bible",
+        "New International Version",
+        "New World Translation",
+        "King James Version"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "What is the official website of Jehovah's Witnesses?",
+       "options": [
+        "kingdom.org",
+        "jw.org",
+        "watchtower.com",
+        "jehovah.net"
+       ],
+       "correct": 1
+      },
+      {
+       "text": "In which year was the name Jehovah's Witnesses adopted?",
+       "options": [
+        "1914",
+        "1919",
+        "1931",
+        "1945"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "What do Jehovah's Witnesses call the yearly event that remembers Jesus' death?",
+       "options": [
+        "The Easter Service",
+        "The Memorial",
+        "The Passover Feast",
+        "Pentecost"
+       ],
+       "correct": 1
+      },
+      {
+       "text": "Which group provides spiritual direction to Jehovah's Witnesses worldwide?",
+       "options": [
+        "The Bishops' Conference",
+        "The Papal Council",
+        "The Governing Body",
+        "The Synod"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Which two groups of appointed men serve in a congregation?",
+       "options": [
+        "Priests and pastors",
+        "Overseers and apostles",
+        "Elders and ministerial servants",
+        "Bishops and deacons"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Who began publishing Zion's Watch Tower magazine in 1879?",
+       "options": [
+        "Charles Taze Russell",
+        "Nathan Knorr",
+        "Frederick Franz",
+        "Joseph Rutherford"
+       ],
+       "correct": 0
+      },
+      {
+       "text": "Where are the world headquarters of Jehovah's Witnesses?",
+       "options": [
+        "Nairobi",
+        "London",
+        "Geneva",
+        "Warwick, New York"
+       ],
+       "correct": 3
+      },
+      {
+       "text": "Who wrote the Bible book of Acts?",
+       "options": [
+        "Peter",
+        "Paul",
+        "Luke",
+        "John"
+       ],
+       "correct": 2
+      },
+      {
+       "type": "number",
+       "text": "How many books are in the Bible?",
+       "answer": 66,
+       "seconds": 25
+      },
+      {
+       "type": "number",
+       "text": "How many apostles did Jesus choose?",
+       "answer": 12,
+       "seconds": 25
+      },
+      {
+       "type": "number",
+       "text": "How many plagues did Jehovah bring on Egypt?",
+       "answer": 10,
+       "seconds": 25
+      },
+      {
+       "type": "number",
+       "text": "How many elders are there in Njakai?",
+       "answer": null,
+       "seconds": 25
+      },
+      {
+       "type": "number",
+       "text": "How many pioneers are there in Njakai?",
+       "answer": null,
+       "seconds": 25
+      },
+      {
+       "type": "number",
+       "text": "How many special pioneers are there in Njakai?",
+       "answer": null,
+       "seconds": 25
+      },
+      {
+       "type": "number",
+       "text": "How many publishers are there in Njakai?",
+       "answer": null,
+       "seconds": 25
+      },
+      {
+       "type": "text",
+       "text": "Who built the ark?",
+       "seconds": 25,
+       "answers": [
+        "Noah"
+       ]
+      },
+      {
+       "type": "text",
+       "text": "What is the first book of the Bible?",
+       "seconds": 25,
+       "answers": [
+        "Genesis"
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Which prophet was swallowed by a great fish?",
+       "seconds": 25,
+       "answers": [
+        "Jonah"
+       ]
+      },
+      {
+       "type": "text",
+       "text": "What is the name of the Bible translation that Jehovah's Witnesses publish?",
+       "seconds": 30,
+       "answers": [
+        "New World Translation",
+        "New World Translation of the Holy Scriptures",
+        "NWT"
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Who was the strongest man in the Bible?",
+       "seconds": 25,
+       "answers": [
+        "Samson"
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Name three of the twelve apostles.",
+       "seconds": 40
+      }
+     ]
+    },
+    {
+     "id": "entertainment",
+     "name": "Entertainment",
+     "questions": [
+      {
+       "text": "Which singer is known as the Queen of Pop?",
+       "options": [
+        "Beyoncé",
+        "Rihanna",
+        "Madonna",
+        "Adele"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Which Kenyan group is famous for the song Jambo Bwana?",
+       "options": [
+        "Sauti Sol",
+        "Them Mushrooms",
+        "Elani",
+        "Gidi Gidi Maji Maji"
+       ],
+       "correct": 1
+      },
+      {
+       "text": "In The Lion King, what is the name of Simba's father?",
+       "options": [
+        "Scar",
+        "Rafiki",
+        "Timon",
+        "Mufasa"
+       ],
+       "correct": 3
+      },
+      {
+       "text": "Which Kenyan group sang the hit Sura Yako?",
+       "options": [
+        "Elani",
+        "H_art the Band",
+        "Sauti Sol",
+        "Wakadinali"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Which film won the Best Picture Oscar at the ceremony held in February 2020?",
+       "options": [
+        "Parasite",
+        "Joker",
+        "1917",
+        "Little Women"
+       ],
+       "correct": 0
+      },
+      {
+       "text": "Which Kenyan actress won an Oscar for 12 Years a Slave?",
+       "options": [
+        "Viola Davis",
+        "Octavia Spencer",
+        "Lupita Nyong'o",
+        "Jennifer Hudson"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Which streaming service produced the series Stranger Things?",
+       "options": [
+        "Hulu",
+        "Disney+",
+        "Netflix",
+        "HBO Max"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Who is known as the King of Pop?",
+       "options": [
+        "Prince",
+        "Elvis Presley",
+        "Justin Timberlake",
+        "Michael Jackson"
+       ],
+       "correct": 3
+      }
+     ]
+    },
+    {
+     "id": "science",
+     "name": "Science",
+     "questions": [
+      {
+       "text": "What gas do humans need to breathe to stay alive?",
+       "options": [
+        "Helium",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Oxygen"
+       ],
+       "correct": 3
+      },
+      {
+       "text": "What is the closest star to Earth?",
+       "options": [
+        "The Sun",
+        "Polaris",
+        "Sirius",
+        "Proxima Centauri"
+       ],
+       "correct": 0
+      },
+      {
+       "text": "How many planets are in our solar system?",
+       "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+       ],
+       "correct": 1
+      },
+      {
+       "text": "Which force keeps us on the ground?",
+       "options": [
+        "Gravity",
+        "Magnetism",
+        "Friction",
+        "Inertia"
+       ],
+       "correct": 0
+      },
+      {
+       "text": "Which part of a cell contains its DNA?",
+       "options": [
+        "Vacuole",
+        "Membrane",
+        "Nucleus",
+        "Ribosome"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "About how fast does light travel?",
+       "options": [
+        "3,000 km per second",
+        "30,000 km per second",
+        "300,000 km per second",
+        "3,000,000 km per second"
+       ],
+       "correct": 2
+      }
+     ]
+    },
+    {
+     "id": "geography",
+     "name": "Geography",
+     "questions": [
+      {
+       "text": "What is the capital city of Uganda?",
+       "options": [
+        "Dodoma",
+        "Addis Ababa",
+        "Kigali",
+        "Kampala"
+       ],
+       "correct": 3
+      },
+      {
+       "text": "Lagos is a city in which country?",
+       "options": [
+        "Senegal",
+        "Ghana",
+        "Nigeria",
+        "Cameroon"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Which ocean borders the coast of Kenya?",
+       "options": [
+        "Arctic Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Pacific Ocean"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Which is the largest continent by area?",
+       "options": [
+        "Asia",
+        "Europe",
+        "Africa",
+        "North America"
+       ],
+       "correct": 0
+      },
+      {
+       "text": "Which line of latitude crosses Kenya?",
+       "options": [
+        "Tropic of Cancer",
+        "The Equator",
+        "Tropic of Capricorn",
+        "Arctic Circle"
+       ],
+       "correct": 1
+      },
+      {
+       "text": "Which country is shaped like a boot?",
+       "options": [
+        "Portugal",
+        "Spain",
+        "Italy",
+        "Greece"
+       ],
+       "correct": 2
+      }
+     ]
+    },
+    {
+     "id": "music",
+     "name": "Music",
+     "questions": [
+      {
+       "text": "Which instrument has black and white keys?",
+       "options": [
+        "Flute",
+        "Piano",
+        "Violin",
+        "Drum"
+       ],
+       "correct": 1
+      },
+      {
+       "text": "How many letter names are used for notes in music (A to G)?",
+       "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Who is known as the Queen of Soul?",
+       "options": [
+        "Diana Ross",
+        "Whitney Houston",
+        "Aretha Franklin",
+        "Tina Turner"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Bob Marley is famous for which style of music?",
+       "options": [
+        "Reggae",
+        "Rock",
+        "Jazz",
+        "Country"
+       ],
+       "correct": 0
+      },
+      {
+       "text": "Which Nigerian star sang \"Essence\" with Tems?",
+       "options": [
+        "Rema",
+        "Burna Boy",
+        "Davido",
+        "Wizkid"
+       ],
+       "correct": 3
+      },
+      {
+       "text": "Which band had members named John, Paul, George and Ringo?",
+       "options": [
+        "ABBA",
+        "Queen",
+        "The Rolling Stones",
+        "The Beatles"
+       ],
+       "correct": 3
+      }
+     ]
+    },
+    {
+     "id": "kenya",
+     "name": "Kenya",
+     "questions": [
+      {
+       "text": "How many counties does Kenya have?",
+       "options": [
+        "42",
+        "45",
+        "47",
+        "50"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "Which two languages are the official languages of Kenya?",
+       "options": [
+        "English and Kiswahili",
+        "English and French",
+        "Kiswahili and Arabic",
+        "English and Luo"
+       ],
+       "correct": 0
+      },
+      {
+       "text": "Which city is nicknamed the Green City in the Sun?",
+       "options": [
+        "Nairobi",
+        "Mombasa",
+        "Kisumu",
+        "Nakuru"
+       ],
+       "correct": 0
+      },
+      {
+       "text": "Which Kenyan lake is famous for its flamingos?",
+       "options": [
+        "Lake Victoria",
+        "Lake Naivasha",
+        "Lake Turkana",
+        "Lake Nakuru"
+       ],
+       "correct": 3
+      },
+      {
+       "text": "Which Kenyan reserve is famous for the wildebeest migration?",
+       "options": [
+        "Aberdare",
+        "Amboseli",
+        "Maasai Mara",
+        "Tsavo"
+       ],
+       "correct": 2
+      },
+      {
+       "text": "What is the name of Kenya's national anthem?",
+       "options": [
+        "Jambo Kenya",
+        "Ee Mungu Nguvu Yetu",
+        "Harambee",
+        "Wimbo wa Taifa"
+       ],
+       "correct": 1
+      }
+     ]
+    },
+    {
+     "id": "math",
+     "name": "Mathematics",
+     "questions": [
+      {
+       "type": "number",
+       "text": "What is 17 × 23?",
+       "answer": 391,
+       "seconds": 45
+      },
+      {
+       "type": "number",
+       "text": "What is 15% of 240?",
+       "answer": 36,
+       "seconds": 45
+      },
+      {
+       "type": "number",
+       "text": "What is the next number in the sequence 2, 6, 12, 20, 30, ... ?",
+       "answer": 42,
+       "seconds": 45
+      },
+      {
+       "type": "number",
+       "text": "A train travels 120 km in 1.5 hours. What is its average speed in km per hour?",
+       "answer": 80,
+       "seconds": 45
+      },
+      {
+       "type": "number",
+       "text": "What is the square root of 1,764?",
+       "answer": 42,
+       "seconds": 45
+      },
+      {
+       "type": "number",
+       "text": "Three workers build a wall in 12 days. How many days would 6 workers need, working at the same pace?",
+       "answer": 6,
+       "seconds": 45
+      },
+      {
+       "type": "number",
+       "text": "What is the sum of all the whole numbers from 1 to 100?",
+       "answer": 5050,
+       "seconds": 45
+      },
+      {
+       "type": "number",
+       "text": "A shirt costs 1,200 shillings after a 20% discount. What was the price before the discount, in shillings?",
+       "answer": 1500,
+       "seconds": 45
+      },
+      {
+       "type": "number",
+       "text": "What is the total of the inside angles of a hexagon, in degrees?",
+       "answer": 720,
+       "seconds": 45
+      },
+      {
+       "text": "What is the value of 7 + 7 × 7 − 7 ÷ 7 ?",
+       "options": [
+        "49",
+        "55",
+        "62",
+        "41"
+       ],
+       "correct": 1,
+       "seconds": 40
+      },
+      {
+       "type": "number",
+       "text": "How many prime numbers are there between 1 and 30?",
+       "answer": 10,
+       "seconds": 45
+      },
+      {
+       "text": "What is 1/4 + 2/3 ?",
+       "options": [
+        "3/7",
+        "11/12",
+        "7/12",
+        "5/12"
+       ],
+       "correct": 1,
+       "seconds": 40
+      },
+      {
+       "type": "number",
+       "text": "What is the next prime number after 89?",
+       "answer": 97,
+       "seconds": 45
+      }
+     ]
+    },
+    {
+     "id": "think",
+     "name": "Think Hard",
+     "questions": [
+      {
+       "type": "number",
+       "text": "A farmer has 17 sheep. All but 9 run away. How many sheep are left?",
+       "answer": 9,
+       "seconds": 40
+      },
+      {
+       "type": "number",
+       "text": "If 5 machines take 5 minutes to make 5 widgets, how many minutes would 100 machines need to make 100 widgets?",
+       "answer": 5,
+       "seconds": 45
+      },
+      {
+       "type": "number",
+       "text": "What number comes next? 1, 1, 2, 3, 5, 8, 13, ...",
+       "answer": 21,
+       "seconds": 40
+      },
+      {
+       "type": "number",
+       "text": "A bat and a ball cost 110 shillings together. The bat costs 100 shillings more than the ball. How many shillings does the ball cost?",
+       "answer": 5,
+       "seconds": 45
+      },
+      {
+       "text": "You are in a race and you overtake the person in second place. What place are you in now?",
+       "options": [
+        "Second",
+        "Third",
+        "Last",
+        "First"
+       ],
+       "correct": 0,
+       "seconds": 40
+      },
+      {
+       "type": "number",
+       "text": "How many months of the year have 28 days?",
+       "answer": 12,
+       "seconds": 40
+      },
+      {
+       "type": "text",
+       "text": "What has keys but cannot open locks?",
+       "seconds": 35,
+       "answers": [
+        "piano",
+        "a piano",
+        "keyboard",
+        "a keyboard"
+       ]
+      },
+      {
+       "type": "text",
+       "text": "What gets wetter the more it dries?",
+       "seconds": 35,
+       "answers": [
+        "towel",
+        "a towel"
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Mary's father has five daughters: Nana, Nene, Nini and Nono. What is the name of the fifth daughter?",
+       "seconds": 40,
+       "answers": [
+        "Mary"
+       ]
+      },
+      {
+       "type": "text",
+       "text": "You have one match. You walk into a dark room that has a candle, an oil lamp and a fireplace. What do you light first?",
+       "seconds": 40,
+       "answers": [
+        "match",
+        "the match",
+        "a match"
+       ]
+      },
+      {
+       "text": "A rooster lays an egg on the very top of a pointed roof. Which way does the egg roll?",
+       "options": [
+        "Neither: roosters do not lay eggs",
+        "Down the left side",
+        "It stays on the point",
+        "Down the right side"
+       ],
+       "correct": 0,
+       "seconds": 40
+      },
+      {
+       "type": "text",
+       "text": "Which word becomes shorter when you add two letters to it?",
+       "seconds": 40,
+       "answers": [
+        "short"
+       ]
+      },
+      {
+       "type": "text",
+       "text": "What can travel all around the world while staying in one corner?",
+       "seconds": 40,
+       "answers": [
+        "stamp",
+        "a stamp",
+        "postage stamp",
+        "a postage stamp"
+       ]
+      }
+     ]
+    }
+   ],
+   "perTeam": 4
+  },
+  {
+   "id": "places",
+   "title": "Guess the place",
+   "kind": "image",
+   "seconds": 15,
+   "prompt": "Which famous place in Kenya is this?",
+   "blurb": "A famous building or landmark in Kenya appears on the screen. Name it.",
+   "items": [
+    {
+     "image": "places/01",
+     "answer": "KICC",
+     "group": "towers"
+    },
+    {
+     "image": "places/02",
+     "answer": "Times Tower",
+     "group": "towers"
+    },
+    {
+     "image": "places/03",
+     "answer": "Britam Tower",
+     "group": "towers"
+    },
+    {
+     "image": "places/04",
+     "answer": "Parliament Buildings",
+     "group": "government"
+    },
+    {
+     "image": "places/05",
+     "answer": "State House",
+     "group": "government"
+    },
+    {
+     "image": "places/06",
+     "answer": "Nyayo House",
+     "group": "government"
+    },
+    {
+     "image": "places/07",
+     "answer": "Fort Jesus",
+     "group": "heritage"
+    },
+    {
+     "image": "places/08",
+     "answer": "Gedi Ruins",
+     "group": "heritage"
+    },
+    {
+     "image": "places/09",
+     "answer": "Bomas of Kenya",
+     "group": "culture"
+    },
+    {
+     "image": "places/10",
+     "answer": "Karen Blixen Museum",
+     "group": "museums"
+    },
+    {
+     "image": "places/11",
+     "answer": "Nairobi National Museum",
+     "group": "museums"
+    },
+    {
+     "image": "places/12",
+     "answer": "Holy Family Basilica",
+     "group": "worship"
+    },
+    {
+     "image": "places/13",
+     "answer": "Jamia Mosque",
+     "group": "worship"
+    },
+    {
+     "image": "places/14",
+     "answer": "All Saints Cathedral",
+     "group": "worship"
+    },
+    {
+     "image": "places/15",
+     "answer": "Kasarani Stadium",
+     "group": "stadiums"
+    },
+    {
+     "image": "places/16",
+     "answer": "Nyayo National Stadium",
+     "group": "stadiums"
+    },
+    {
+     "image": "places/17",
+     "answer": "SGR Nairobi Terminus",
+     "group": "transport"
+    },
+    {
+     "image": "places/18",
+     "answer": "Mombasa Tusks",
+     "group": "monuments"
+    },
+    {
+     "image": "places/19",
+     "answer": "Uhuru Gardens",
+     "group": "monuments"
+    },
+    {
+     "image": "places/20",
+     "answer": "Kenya National Theatre",
+     "group": "culture"
+    }
+   ],
+   "pool": [
+    {
+     "name": "I&M Tower",
+     "group": "towers"
+    },
+    {
+     "name": "Teleposta Towers",
+     "group": "towers"
+    },
+    {
+     "name": "Anniversary Towers",
+     "group": "towers"
+    },
+    {
+     "name": "UAP Old Mutual Tower",
+     "group": "towers"
+    },
+    {
+     "name": "Harambee House",
+     "group": "government"
+    },
+    {
+     "name": "Supreme Court of Kenya",
+     "group": "government"
+    },
+    {
+     "name": "City Hall",
+     "group": "government"
+    },
+    {
+     "name": "Treasury Building",
+     "group": "government"
+    },
+    {
+     "name": "Lamu Fort",
+     "group": "heritage"
+    },
+    {
+     "name": "Thimlich Ohinga",
+     "group": "heritage"
+    },
+    {
+     "name": "Hyrax Hill",
+     "group": "heritage"
+    },
+    {
+     "name": "Jumba la Mtwana",
+     "group": "heritage"
+    },
+    {
+     "name": "Nairobi Gallery",
+     "group": "museums"
+    },
+    {
+     "name": "Kenya National Archives",
+     "group": "museums"
+    },
+    {
+     "name": "Afraha Stadium",
+     "group": "stadiums"
+    },
+    {
+     "name": "Kipchoge Keino Stadium",
+     "group": "stadiums"
+    },
+    {
+     "name": "Kinoru Stadium",
+     "group": "stadiums"
+    },
+    {
+     "name": "Bukhungu Stadium",
+     "group": "stadiums"
+    },
+    {
+     "name": "Jomo Kenyatta International Airport",
+     "group": "transport"
+    },
+    {
+     "name": "Moi International Airport",
+     "group": "transport"
+    },
+    {
+     "name": "Nairobi Railway Station",
+     "group": "transport"
+    },
+    {
+     "name": "Mombasa SGR Terminus",
+     "group": "transport"
+    },
+    {
+     "name": "Dedan Kimathi Statue",
+     "group": "monuments"
+    },
+    {
+     "name": "Tom Mboya Statue",
+     "group": "monuments"
+    },
+    {
+     "name": "Nyayo Monument",
+     "group": "monuments"
+    },
+    {
+     "name": "Mama Ngina Waterfront",
+     "group": "culture"
+    },
+    {
+     "name": "Haller Park",
+     "group": "culture"
+    },
+    {
+     "name": "Nairobi Baptist Church",
+     "group": "worship"
+    },
+    {
+     "name": "Nairobi Chapel",
+     "group": "worship"
+    }
+   ]
+  },
+  {
+   "id": "artists",
+   "title": "Guess your artist",
+   "kind": "image",
+   "seconds": 15,
+   "prompt": "Which famous artist is this?",
+   "blurb": "Only part of an artist's face appears: the eyes, the smile or half the face. Painters, composers and musicians from the 1800s to today. The full picture is shown with the answer.",
+   "items": [
+    {
+     "image": "artists/01",
+     "answer": "Ludwig van Beethoven",
+     "group": "classical",
+     "crop": "eyes"
+    },
+    {
+     "image": "artists/02",
+     "answer": "Frédéric Chopin",
+     "group": "classical",
+     "crop": "smile"
+    },
+    {
+     "image": "artists/03",
+     "answer": "Vincent van Gogh",
+     "group": "painters",
+     "crop": "half-left"
+    },
+    {
+     "image": "artists/04",
+     "answer": "Claude Monet",
+     "group": "painters",
+     "crop": "half-right"
+    },
+    {
+     "image": "artists/05",
+     "answer": "Pablo Picasso",
+     "group": "painters",
+     "crop": "eyes"
+    },
+    {
+     "image": "artists/06",
+     "answer": "Frida Kahlo",
+     "group": "painters",
+     "crop": "smile"
+    },
+    {
+     "image": "artists/07",
+     "answer": "Louis Armstrong",
+     "group": "jazz",
+     "crop": "half-left"
+    },
+    {
+     "image": "artists/08",
+     "answer": "Elvis Presley",
+     "group": "rock",
+     "crop": "half-right"
+    },
+    {
+     "image": "artists/09",
+     "answer": "Bob Marley",
+     "group": "reggae",
+     "crop": "eyes"
+    },
+    {
+     "image": "artists/10",
+     "answer": "Michael Jackson",
+     "group": "pop",
+     "crop": "smile"
+    },
+    {
+     "image": "artists/11",
+     "answer": "Freddie Mercury",
+     "group": "rock",
+     "crop": "half-left"
+    },
+    {
+     "image": "artists/12",
+     "answer": "Whitney Houston",
+     "group": "pop",
+     "crop": "half-right"
+    },
+    {
+     "image": "artists/13",
+     "answer": "Miriam Makeba",
+     "group": "african",
+     "crop": "eyes"
+    },
+    {
+     "image": "artists/14",
+     "answer": "Fela Kuti",
+     "group": "african",
+     "crop": "smile"
+    },
+    {
+     "image": "artists/15",
+     "answer": "Lucky Dube",
+     "group": "african",
+     "crop": "half-left"
+    },
+    {
+     "image": "artists/16",
+     "answer": "Tupac Shakur",
+     "group": "hiphop",
+     "crop": "half-right"
+    },
+    {
+     "image": "artists/17",
+     "answer": "Beyoncé",
+     "group": "pop",
+     "crop": "eyes"
+    },
+    {
+     "image": "artists/18",
+     "answer": "Nyashinski",
+     "group": "kenyan",
+     "crop": "smile"
+    }
+   ],
+   "pool": [
+    {
+     "name": "Wolfgang Amadeus Mozart",
+     "group": "classical"
+    },
+    {
+     "name": "Pyotr Tchaikovsky",
+     "group": "classical"
+    },
+    {
+     "name": "Johann Sebastian Bach",
+     "group": "classical"
+    },
+    {
+     "name": "Richard Wagner",
+     "group": "classical"
+    },
+    {
+     "name": "Leonardo da Vinci",
+     "group": "painters"
+    },
+    {
+     "name": "Rembrandt",
+     "group": "painters"
+    },
+    {
+     "name": "Salvador Dalí",
+     "group": "painters"
+    },
+    {
+     "name": "Michelangelo",
+     "group": "painters"
+    },
+    {
+     "name": "Ray Charles",
+     "group": "jazz"
+    },
+    {
+     "name": "Nina Simone",
+     "group": "jazz"
+    },
+    {
+     "name": "Aretha Franklin",
+     "group": "jazz"
+    },
+    {
+     "name": "Duke Ellington",
+     "group": "jazz"
+    },
+    {
+     "name": "Mick Jagger",
+     "group": "rock"
+    },
+    {
+     "name": "John Lennon",
+     "group": "rock"
+    },
+    {
+     "name": "Jimi Hendrix",
+     "group": "rock"
+    },
+    {
+     "name": "Elton John",
+     "group": "rock"
+    },
+    {
+     "name": "Madonna",
+     "group": "pop"
+    },
+    {
+     "name": "Prince",
+     "group": "pop"
+    },
+    {
+     "name": "Rihanna",
+     "group": "pop"
+    },
+    {
+     "name": "Celine Dion",
+     "group": "pop"
+    },
+    {
+     "name": "Peter Tosh",
+     "group": "reggae"
+    },
+    {
+     "name": "Jimmy Cliff",
+     "group": "reggae"
+    },
+    {
+     "name": "Burning Spear",
+     "group": "reggae"
+    },
+    {
+     "name": "Hugh Masekela",
+     "group": "african"
+    },
+    {
+     "name": "Youssou N'Dour",
+     "group": "african"
+    },
+    {
+     "name": "Angélique Kidjo",
+     "group": "african"
+    },
+    {
+     "name": "Oliver Mtukudzi",
+     "group": "african"
+    },
+    {
+     "name": "The Notorious B.I.G.",
+     "group": "hiphop"
+    },
+    {
+     "name": "Jay-Z",
+     "group": "hiphop"
+    },
+    {
+     "name": "Eminem",
+     "group": "hiphop"
+    },
+    {
+     "name": "Kendrick Lamar",
+     "group": "hiphop"
+    },
+    {
+     "name": "Eric Wainaina",
+     "group": "kenyan"
+    },
+    {
+     "name": "Daudi Kabaka",
+     "group": "kenyan"
+    },
+    {
+     "name": "Ayub Ogada",
+     "group": "kenyan"
+    },
+    {
+     "name": "Juacali",
+     "group": "kenyan"
+    },
+    {
+     "name": "Khaligraph Jones",
+     "group": "kenyan"
+    }
+   ]
+  }
+ ]
+}
